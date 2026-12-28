@@ -1,2 +1,0 @@
-# javascript
-My javascript practice
